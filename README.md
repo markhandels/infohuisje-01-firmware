@@ -11,3 +11,4 @@ geheugen van elk bordje.
 | Versie | Bestand | Grootte | MD5 |
 |---|---|---|---|
 | 2026.12.28b | fw/2026.12.28b.bin | 1193984 | 71418bb9a8ac1248915bfc0e3469f77b |
+| 2026.12.28c | fw/2026.12.28c.bin | 1193984 | e3f3778dcc27ca1487276d84513bd3e7 |
